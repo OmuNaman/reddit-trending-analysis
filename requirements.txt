@@ -1,0 +1,6 @@
+praw>=7.7.1
+prawcore>=2.4.0
+google-genai>=1.0.0
+python-dotenv>=1.0.1
+requests>=2.31.0
+rich>=13.7.0
